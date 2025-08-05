@@ -1,0 +1,13 @@
+{
+  "name": "PixoChat",
+  "short_name": "PixoChat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Messagerie instantanée avec Firebase",
+  "icons": [{
+    "src": "logo.png",
+    "type": "image/png",
+    "sizes": "192x192"
+  }]
+}
